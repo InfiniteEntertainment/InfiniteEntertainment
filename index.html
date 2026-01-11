@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinite Entertainment</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:opsz,wght@5..120,400,500,600&family=Inter:wght@300,400,500&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- STARTING PART (CHANGED): Picture 2 hero layout -->
+    <header class="hero">
+      <div class="hero-frame">
+        <!-- Left portrait -->
+        <div class="hero-left parallax" data-speed="0.22" aria-label="Portrait image">
+          <img src="assets/gg1.jpg" alt="Model portrait" />
+          <div class="hero-left-vignette"></div>
+        </div>
+
+        <!-- Right fabric -->
+        <div class="hero-right parallax" data-speed="0.16" aria-label="Backdrop image">
+          <img src="assets/gg2.jpg" alt="Backdrop" />
+          <div class="hero-right-overlay"></div>
+
+          <!-- Title overlay -->
+          <div class="hero-title">
+            <div class="hero-title-inner">
+              <h1>
+                <span>Infinite</span>
+                <span>Entertainment</span>
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- First paragraph (kept; now placed under hero like the Picture 2 layout) -->
+    <section class="intro">
+      <p>
+        Infinite Entertainment is a premier modeling and talent agency founded in San Diego, with an expanding presence across Los Angeles and Las Vegas. Built on strategic partnerships and elevated standards, Infinite Entertainment connects top-tier talent with high-value opportunities in fashion, entertainment, and brand development.
+        <br><br>
+        <a href="mailto:infinite.entertainmentsd@gmail.com">infinite.entertainmentsd@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- EVERYTHING BELOW THIS STAYS THE SAME -->
+
+    <!-- SECTION 2: two photos, no text -->
+    <section class="section section-two">
+      <figure class="card parallax" data-speed="0.18">
+        <img src="assets/gg3.jpg" alt="Photo 1" />
+      </figure>
+
+      <figure class="card parallax" data-speed="0.16">
+        <img src="assets/multra.jpg" alt="Photo 2" />
+      </figure>
+    </section>
+
+    <!-- SECTION 3: second paragraph centered -->
+    <section class="section section-centered">
+      <div class="center-copy">
+        <p>
+          We collaborate with entrepreneurs and industry leaders who combine strong business acumen with integrity and vision—creating environments where talent can thrive and meaningful revenue is generated. Our agency is driven by professionalism, discretion, and long-term growth, ensuring every engagement is both purposeful and profitable.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: gallery with 15 photo slots -->
+    <section class="section section-gallery" aria-label="Gallery">
+      <div class="gallery">
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/gg4.jpg" alt="Gallery 1"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/gg5.jpg" alt="Gallery 2"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/gg6.jpg" alt="Gallery 3"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/s1.jpg" alt="Gallery 4"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/s2.jpg" alt="Gallery 5"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/s3.jpg" alt="Gallery 6"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/j1.jpg" alt="Gallery 7"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/j2.jpg" alt="Gallery 8"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/j3.jpg" alt="Gallery 9"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/m1.jpg" alt="Gallery 10"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/m2.jpg" alt="Gallery 11"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/m3.jpg" alt="Gallery 12"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/g1.jpg" alt="Gallery 13"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/g2.jpg" alt="Gallery 14"></figure>
+        <figure class="gcard parallax" data-speed="0.12"><img src="assets/g3.jpg" alt="Gallery 15"></figure>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Infinite Entertainment</small>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
